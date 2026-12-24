@@ -1,0 +1,22 @@
+# Hack The Box Writeups
+
+Machine writeups and cybersecurity notes by **Ramón González Balcarce**.
+
+Each writeup covers enumeration, the access path, and the lessons learned, written after completing the machine.
+
+## Machines
+
+| Machine | Service | Status |
+|---|---|---|
+| [Sequel](hack-the-box-sequel.md) | MySQL / MariaDB, port 3306 | ✅ Completed |
+
+## Focus
+
+- 🔐 Security Operations and SOC monitoring
+- 🛡️ Network Security and Threat Detection
+- 🚨 Incident Response and Log Analysis
+- 💻 Linux
+
+## Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ramongbalcarce/)
