@@ -8,7 +8,7 @@ Each writeup covers enumeration, the access path, and the lessons learned, writt
 
 | Machine | Service | Status |
 |---|---|---|
-| [Sequel](hack-the-box-sequel.md) | MySQL / MariaDB, port 3306 | ✅ Completed |
+| [Sequel](hack-the-box-sequel.md) | MySQL / MariaDB, port 3306 | ✅ Completed | [Appointment](hack-the-box-appointment.md) | HTTP, port 80, SQL Injection | ✅ Completed |
 
 ## Focus
 
